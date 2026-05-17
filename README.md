@@ -67,3 +67,4 @@ python3 evaluation/run_evaluation.py
 ├── docs/             # отчёт по проекту (report.docx)
 └── docker-compose.yml
 ```
+
