@@ -1,0 +1,482 @@
+[
+  {
+    "id": "vacancy_001",
+    "title": "Senior Python Backend Developer",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "280 000 — 380 000 ₽",
+    "format": "Гибридный",
+    "description": "Ищем опытного Python-разработчика для создания высоконагруженных backend-сервисов в команде цифровых продуктов для нефтегазовой отрасли.",
+    "requirements": {
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker",
+        "Redis"
+      ],
+      "nice_to_have": [
+        "Kubernetes",
+        "Kafka",
+        "gRPC",
+        "Prometheus"
+      ],
+      "min_experience_years": 4,
+      "education": "Высшее техническое"
+    },
+    "responsibilities": [
+      "Проектирование и разработка RESTful и gRPC API",
+      "Разработка высоконагруженных сервисов на Python/FastAPI",
+      "Участие в code review и поддержание высокого quality bar",
+      "Оптимизация запросов к PostgreSQL",
+      "Работа в Agile-команде (Scrum/Kanban)"
+    ],
+    "domain": "it"
+  },
+  {
+    "id": "vacancy_002",
+    "title": "Data Scientist / ML Engineer",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "260 000 — 360 000 ₽",
+    "format": "Гибридный",
+    "description": "Разработка ML-моделей для задач предиктивного обслуживания оборудования и оптимизации добычи нефти.",
+    "requirements": {
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "pandas",
+        "SQL"
+      ],
+      "nice_to_have": [
+        "MLflow",
+        "Airflow",
+        "Spark",
+        "ClickHouse",
+        "Kubernetes"
+      ],
+      "min_experience_years": 3,
+      "education": "Высшее техническое"
+    },
+    "responsibilities": [
+      "Исследование данных и разработка ML-моделей",
+      "Внедрение моделей в production",
+      "Работа с большими объёмами данных (Spark, ClickHouse)",
+      "Коммуникация с бизнес-заказчиками"
+    ],
+    "domain": "it"
+  },
+  {
+    "id": "vacancy_003",
+    "title": "DevOps / Platform Engineer",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "270 000 — 360 000 ₽",
+    "format": "Гибридный",
+    "description": "Построение и поддержка cloud-native инфраструктуры для платформы цифровых сервисов.",
+    "requirements": {
+      "required_skills": [
+        "Kubernetes",
+        "Docker",
+        "CI/CD",
+        "Linux",
+        "Terraform"
+      ],
+      "nice_to_have": [
+        "Helm",
+        "Ansible",
+        "GitLab CI",
+        "Prometheus",
+        "Grafana"
+      ],
+      "min_experience_years": 3,
+      "education": "Высшее техническое"
+    },
+    "responsibilities": [
+      "Поддержка и развитие Kubernetes-кластеров",
+      "Разработка CI/CD пайплайнов",
+      "IaC с Terraform/Ansible",
+      "Мониторинг и алертинг (Prometheus/Grafana)"
+    ],
+    "domain": "it"
+  },
+  {
+    "id": "vacancy_004",
+    "title": "Финансовый аналитик",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "180 000 — 240 000 ₽",
+    "format": "Офис",
+    "description": "Финансовое планирование и анализ деятельности технологического центра компетенций.",
+    "requirements": {
+      "required_skills": [
+        "финансовый анализ",
+        "Excel",
+        "МСФО",
+        "финансовое моделирование",
+        "1С"
+      ],
+      "nice_to_have": [
+        "Power BI",
+        "Python",
+        "SAP",
+        "бюджетирование"
+      ],
+      "min_experience_years": 3,
+      "education": "Высшее экономическое"
+    },
+    "responsibilities": [
+      "Финансовый анализ проектов и бизнес-единиц",
+      "Подготовка финансовой отчётности по МСФО/РСБУ",
+      "Разработка финансовых моделей",
+      "Бюджетирование и план-факт анализ"
+    ],
+    "domain": "finance"
+  },
+  {
+    "id": "vacancy_005",
+    "title": "Риск-менеджер",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "200 000 — 280 000 ₽",
+    "format": "Гибридный",
+    "description": "Управление операционными и финансовыми рисками цифровых продуктов компании.",
+    "requirements": {
+      "required_skills": [
+        "риск-менеджмент",
+        "МСФО",
+        "Excel",
+        "финансовый анализ"
+      ],
+      "nice_to_have": [
+        "Basel III",
+        "Python",
+        "SQL",
+        "VaR"
+      ],
+      "min_experience_years": 4,
+      "education": "Высшее экономическое или юридическое"
+    },
+    "responsibilities": [
+      "Идентификация и оценка рисков",
+      "Разработка методологии управления рисками",
+      "Подготовка риск-отчётности"
+    ],
+    "domain": "finance"
+  },
+  {
+    "id": "vacancy_006",
+    "title": "Финансовый контролёр",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "190 000 — 250 000 ₽",
+    "format": "Офис",
+    "description": "Контроль финансовой деятельности, подготовка управленческой отчётности.",
+    "requirements": {
+      "required_skills": [
+        "МСФО",
+        "РСБУ",
+        "управленческий учёт",
+        "1С",
+        "бюджетирование"
+      ],
+      "nice_to_have": [
+        "SAP",
+        "Power BI",
+        "Excel",
+        "аудит"
+      ],
+      "min_experience_years": 3,
+      "education": "Высшее экономическое"
+    },
+    "responsibilities": [
+      "Контроль финансовых показателей",
+      "Управленческая отчётность",
+      "Бюджетный контроль"
+    ],
+    "domain": "finance"
+  },
+  {
+    "id": "vacancy_007",
+    "title": "IT-рекрутер (Talent Acquisition)",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "150 000 — 200 000 ₽",
+    "format": "Гибридный",
+    "description": "Закрытие IT-вакансий (Python, Data, DevOps) в ГПН-ЦР.",
+    "requirements": {
+      "required_skills": [
+        "IT-рекрутинг",
+        "Boolean Search",
+        "LinkedIn Recruiter",
+        "sourcing"
+      ],
+      "nice_to_have": [
+        "hh.ru",
+        "ATS",
+        "HR-аналитика",
+        "брендинг работодателя"
+      ],
+      "min_experience_years": 2,
+      "education": "Высшее"
+    },
+    "responsibilities": [
+      "Самостоятельное закрытие IT-вакансий",
+      "Active sourcing на LinkedIn / GitHub",
+      "Проведение первичных интервью",
+      "Работа с ATS"
+    ],
+    "domain": "hr"
+  },
+  {
+    "id": "vacancy_008",
+    "title": "HR Business Partner",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "180 000 — 250 000 ₽",
+    "format": "Гибридный",
+    "description": "HRBP для нескольких продуктовых команд в технологическом центре.",
+    "requirements": {
+      "required_skills": [
+        "HRBP",
+        "рекрутинг",
+        "onboarding",
+        "HR-политики",
+        "ТК РФ"
+      ],
+      "nice_to_have": [
+        "OKR",
+        "HR-аналитика",
+        "change management",
+        "C&B"
+      ],
+      "min_experience_years": 4,
+      "education": "Высшее"
+    },
+    "responsibilities": [
+      "Партнёрство с руководителями продуктов",
+      "Участие в подборе ключевых специалистов",
+      "Развитие культуры и вовлечённости"
+    ],
+    "domain": "hr"
+  },
+  {
+    "id": "vacancy_009",
+    "title": "HR-аналитик",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "160 000 — 210 000 ₽",
+    "format": "Гибридный",
+    "description": "Аналитика HR-данных для поддержки стратегических решений.",
+    "requirements": {
+      "required_skills": [
+        "HR-аналитика",
+        "Power BI",
+        "SQL",
+        "Excel",
+        "ATS"
+      ],
+      "nice_to_have": [
+        "Python",
+        "дашборды",
+        "Tableau",
+        "воронка найма"
+      ],
+      "min_experience_years": 2,
+      "education": "Высшее"
+    },
+    "responsibilities": [
+      "Разработка HR-дашбордов",
+      "Анализ воронки найма",
+      "Формирование регулярной HR-отчётности"
+    ],
+    "domain": "hr"
+  },
+  {
+    "id": "vacancy_010",
+    "title": "Product Marketing Manager",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "200 000 — 270 000 ₽",
+    "format": "Гибридный",
+    "description": "Вывод новых цифровых продуктов на рынок, позиционирование и GTM-стратегии.",
+    "requirements": {
+      "required_skills": [
+        "product marketing",
+        "GTM-стратегия",
+        "positioning",
+        "A/B тестирование"
+      ],
+      "nice_to_have": [
+        "SQL",
+        "Amplitude",
+        "брендинг",
+        "исследования аудитории"
+      ],
+      "min_experience_years": 3,
+      "education": "Высшее"
+    },
+    "responsibilities": [
+      "Разработка GTM-стратегий для новых продуктов",
+      "Позиционирование и messaging",
+      "Работа с продуктовыми командами"
+    ],
+    "domain": "marketing"
+  },
+  {
+    "id": "vacancy_011",
+    "title": "Performance Marketing Manager",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "180 000 — 240 000 ₽",
+    "format": "Гибридный",
+    "description": "Управление digital-каналами для продвижения B2B-продуктов.",
+    "requirements": {
+      "required_skills": [
+        "performance marketing",
+        "Google Ads",
+        "Яндекс.Директ",
+        "аналитика"
+      ],
+      "nice_to_have": [
+        "SQL",
+        "Power BI",
+        "A/B тестирование",
+        "attribution"
+      ],
+      "min_experience_years": 3,
+      "education": "Высшее"
+    },
+    "responsibilities": [
+      "Управление рекламными кампаниями",
+      "Аналитика эффективности каналов",
+      "Оптимизация CPA/ROI"
+    ],
+    "domain": "marketing"
+  },
+  {
+    "id": "vacancy_012",
+    "title": "CRM-маркетолог",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "160 000 — 220 000 ₽",
+    "format": "Гибридный",
+    "description": "Автоматизация маркетинговых коммуникаций с B2B-клиентами через CRM.",
+    "requirements": {
+      "required_skills": [
+        "CRM",
+        "email-маркетинг",
+        "сегментация",
+        "SQL"
+      ],
+      "nice_to_have": [
+        "Mindbox",
+        "CDP",
+        "Python",
+        "retention"
+      ],
+      "min_experience_years": 2,
+      "education": "Высшее"
+    },
+    "responsibilities": [
+      "Настройка CRM-коммуникаций",
+      "Сегментация клиентской базы",
+      "A/B тесты рассылок"
+    ],
+    "domain": "marketing"
+  },
+  {
+    "id": "vacancy_013",
+    "title": "Технолог нефтепереработки",
+    "company": "Газпромнефть — Цифровые решения (НПЗ)",
+    "city": "Москва",
+    "salary": "180 000 — 250 000 ₽",
+    "format": "Офис",
+    "description": "Разработка цифровых двойников технологических процессов НПЗ.",
+    "requirements": {
+      "required_skills": [
+        "нефтепереработка",
+        "АСУТП",
+        "технологические регламенты",
+        "Хемкад"
+      ],
+      "nice_to_have": [
+        "AutoCAD",
+        "Python",
+        "SAP PM",
+        "цифровой двойник"
+      ],
+      "min_experience_years": 3,
+      "education": "Высшее техническое"
+    },
+    "responsibilities": [
+      "Разработка технологических регламентов",
+      "Расчёты технологических процессов",
+      "Участие в проектах цифровизации НПЗ"
+    ],
+    "domain": "oil_gas"
+  },
+  {
+    "id": "vacancy_014",
+    "title": "Геолог / Специалист по моделированию пластов",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Тюмень",
+    "salary": "200 000 — 290 000 ₽",
+    "format": "Офис",
+    "description": "Геологическое и гидродинамическое моделирование для оптимизации разработки месторождений.",
+    "requirements": {
+      "required_skills": [
+        "геология нефти и газа",
+        "Petrel",
+        "подсчёт запасов",
+        "ГИС"
+      ],
+      "nice_to_have": [
+        "Eclipse",
+        "Python",
+        "3D-моделирование",
+        "SLB"
+      ],
+      "min_experience_years": 3,
+      "education": "Высшее геологическое или нефтегазовое"
+    },
+    "responsibilities": [
+      "Построение геологических моделей в Petrel",
+      "Подсчёт запасов",
+      "Анализ ГИС"
+    ],
+    "domain": "oil_gas"
+  },
+  {
+    "id": "vacancy_015",
+    "title": "Специалист по HSE / Промышленной безопасности",
+    "company": "Газпромнефть — Цифровые решения",
+    "city": "Москва",
+    "salary": "160 000 — 220 000 ₽",
+    "format": "Офис",
+    "description": "Обеспечение соответствия требованиям промышленной безопасности и охраны труда.",
+    "requirements": {
+      "required_skills": [
+        "промышленная безопасность",
+        "СУОТ",
+        "охрана труда",
+        "ТК РФ"
+      ],
+      "nice_to_have": [
+        "ISO 45001",
+        "ПБ 08-624",
+        "Ростехнадзор",
+        "расследование НС"
+      ],
+      "min_experience_years": 2,
+      "education": "Высшее техническое или юридическое"
+    },
+    "responsibilities": [
+      "Проведение инструктажей и обучений",
+      "Контроль выполнения требований ПБ",
+      "Взаимодействие с Ростехнадзором"
+    ],
+    "domain": "oil_gas"
+  }
+]

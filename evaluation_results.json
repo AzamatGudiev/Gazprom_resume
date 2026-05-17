@@ -1,0 +1,131 @@
+{
+  "summary": {
+    "ndcg_at_5": 0.9638,
+    "ndcg_at_10": 0.975,
+    "mrr": 0.8077,
+    "precision_at_5": 0.3231,
+    "precision_at_10": 0.1615,
+    "avg_skill_coverage_pct": 23.9231,
+    "avg_best_match_rank": 1.0769,
+    "num_queries": 13
+  },
+  "per_vacancy": {
+    "vacancy_002": {
+      "ndcg@5": 1.0,
+      "ndcg@10": 0.9747,
+      "mrr": 1.0,
+      "precision@5": 0.4,
+      "precision@10": 0.2,
+      "avg_skill_coverage": 38.0,
+      "best_match_rank": 1
+    },
+    "vacancy_003": {
+      "ndcg@5": 0.8508,
+      "ndcg@10": 0.8609,
+      "mrr": 0.5,
+      "precision@5": 0.2,
+      "precision@10": 0.1,
+      "avg_skill_coverage": 22.0,
+      "best_match_rank": 2
+    },
+    "vacancy_005": {
+      "ndcg@5": 1.0,
+      "ndcg@10": 0.9701,
+      "mrr": 1.0,
+      "precision@5": 0.8,
+      "precision@10": 0.4,
+      "avg_skill_coverage": 32.5,
+      "best_match_rank": 1
+    },
+    "vacancy_006": {
+      "ndcg@5": 1.0,
+      "ndcg@10": 1.0,
+      "mrr": 1.0,
+      "precision@5": 1.0,
+      "precision@10": 0.5,
+      "avg_skill_coverage": 26.0,
+      "best_match_rank": 1
+    },
+    "vacancy_007": {
+      "ndcg@5": 1.0,
+      "ndcg@10": 1.0,
+      "mrr": 1.0,
+      "precision@5": 0.4,
+      "precision@10": 0.2,
+      "avg_skill_coverage": 22.5,
+      "best_match_rank": 1
+    },
+    "vacancy_008": {
+      "ndcg@5": 1.0,
+      "ndcg@10": 1.0,
+      "mrr": 0.0,
+      "precision@5": 0.0,
+      "precision@10": 0.0,
+      "avg_skill_coverage": 16.0,
+      "best_match_rank": 1
+    },
+    "vacancy_009": {
+      "ndcg@5": 0.8609,
+      "ndcg@10": 0.9407,
+      "mrr": 1.0,
+      "precision@5": 0.2,
+      "precision@10": 0.1,
+      "avg_skill_coverage": 34.0,
+      "best_match_rank": 1
+    },
+    "vacancy_010": {
+      "ndcg@5": 1.0,
+      "ndcg@10": 1.0,
+      "mrr": 1.0,
+      "precision@5": 0.2,
+      "precision@10": 0.1,
+      "avg_skill_coverage": 17.5,
+      "best_match_rank": 1
+    },
+    "vacancy_011": {
+      "ndcg@5": 1.0,
+      "ndcg@10": 1.0,
+      "mrr": 0.0,
+      "precision@5": 0.0,
+      "precision@10": 0.0,
+      "avg_skill_coverage": 27.5,
+      "best_match_rank": 1
+    },
+    "vacancy_012": {
+      "ndcg@5": 0.8176,
+      "ndcg@10": 0.9285,
+      "mrr": 1.0,
+      "precision@5": 0.2,
+      "precision@10": 0.1,
+      "avg_skill_coverage": 32.5,
+      "best_match_rank": 1
+    },
+    "vacancy_013": {
+      "ndcg@5": 1.0,
+      "ndcg@10": 1.0,
+      "mrr": 1.0,
+      "precision@5": 0.2,
+      "precision@10": 0.1,
+      "avg_skill_coverage": 12.5,
+      "best_match_rank": 1
+    },
+    "vacancy_014": {
+      "ndcg@5": 1.0,
+      "ndcg@10": 1.0,
+      "mrr": 1.0,
+      "precision@5": 0.2,
+      "precision@10": 0.1,
+      "avg_skill_coverage": 17.5,
+      "best_match_rank": 1
+    },
+    "vacancy_015": {
+      "ndcg@5": 1.0,
+      "ndcg@10": 1.0,
+      "mrr": 1.0,
+      "precision@5": 0.4,
+      "precision@10": 0.2,
+      "avg_skill_coverage": 12.5,
+      "best_match_rank": 1
+    }
+  }
+}
